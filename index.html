@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090806">
+  <title>A Little Surprise ✨</title>
+  <meta name="description" content="A little surprise, made with love.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="mystery-mode">
+  <div class="ambient" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="monogram" href="#home" aria-label="Back to top">M<span>✦</span></a>
+    <div class="top-actions">
+      <button class="sound-toggle" id="soundToggle" aria-label="Toggle background music" title="Background music">
+        <span class="sound-bars"><i></i><i></i><i></i><i></i></span>
+        <span id="soundLabel">Music off</span>
+      </button>
+      
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div>
+      <p class="eyebrow reveal">SOMETHING SPECIAL IS WAITING</p>
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="hero-crown reveal" aria-hidden="true">✧</div>
+      <h1 class="hero-title reveal"><span>I have a little</span><em>surprise for you…</em></h1>
+      <p class="hero-sub reveal">A little mystery. A few beautiful moments.<br>And something made just for you.</p>
+      <button class="gold-button reveal" id="startSurprise">Open something special <span>✦</span></button>
+      <div class="scroll-note">YOUR LITTLE ADVENTURE STARTS HERE <span>✦</span></div>
+      <div class="hero-spark spark-a">✦</div><div class="hero-spark spark-b">✧</div><div class="hero-spark spark-c">✦</div>
+    </section>
+
+    <section class="message section" id="surprise">
+      <div class="section-kicker reveal">01 — A NOTE FOR YOU</div>
+      <div class="message-card reveal">
+        <div class="card-corner">✧</div>
+        <p class="script">To my beautiful wife, my Mahalakshmi,</p>
+        <h2>You came into my life<br><em>and filled it with colours.</em></h2>
+        <p class="message-copy love-letter">Before you came into my life, I knew what happiness was, but I never knew life could become this colourful, peaceful and beautiful. You brought a new meaning to my days, warmth to my heart and a thousand little reasons to smile. I am truly, endlessly happy to have you in my life. You are not just my wife — you are my best friend, my strength, my comfort, and my favourite person in this world. Your smile makes my hardest days lighter, your love makes me feel complete, and simply having you beside me makes every ordinary moment special. I may not always find the perfect words to express how much you mean to me, but I hope you always feel it in the way I love you. If life gave me a thousand chances to choose, I would choose you every single time. Thank you for being you, for sharing this beautiful journey with me, and for making my world brighter just by being in it. I wish you a lifetime of happiness, good health, dreams coming true and countless reasons to smile. Happy Birthday, my love. You are one of the best things that has ever happened to me, and I am grateful for you every single day.</p>
+        <p class="promise-line">My favourite chapter will always be the one where I get to do life with you.</p>
+        <p class="signature">Forever yours, with all my love <span>♥</span></p>
+      </div>
+      <div class="floating-heart heart-one">♡</div><div class="floating-heart heart-two">♥</div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-kicker reveal">02 — LITTLE MOMENTS, BIG LOVE</div>
+      <h2 class="section-title reveal">Our golden <em>memories</em></h2>
+      <p class="section-desc reveal">A few favourite snapshots, with many more still to come.</p>
+      <div class="gallery reveal">
+        <div class="photo-card photo-large has-photo">
+          <img src="images/photo1.jpg" alt="Our favourite memory together" class="photo-img">
+          <span class="photo-caption">My favourite person, my favourite memory</span>
+        </div>
+        <div class="photo-card photo-tall has-photo">
+          <img src="images/photo2.jpg" alt="Mahalakshmi smiling" class="photo-img">
+          <span class="photo-caption">Your smile makes my world brighter</span>
+        </div>
+        <div class="photo-card photo-wide has-photo">
+          <img src="images/photo3.jpg" alt="A special moment together" class="photo-img">
+          <span class="photo-caption">Together is my favourite place</span>
+        </div>
+      </div>
+      <p class="photo-hint">Every picture holds a memory I wish I could relive with you. ♥</p>
+    </section>
+
+    <section class="cake-section section">
+      <div class="section-kicker reveal">03 — MAKE A WISH</div>
+      <h2 class="section-title reveal">One wish. <em>A thousand possibilities.</em></h2>
+      <p class="section-desc reveal">Tap the candles and make your birthday wish come true.</p>
+      <div class="cake-wrap reveal">
+        <div class="flame-row">
+          <button class="flame" aria-label="Blow out candle 1"><i></i></button>
+          <button class="flame" aria-label="Blow out candle 2"><i></i></button>
+          <button class="flame" aria-label="Blow out candle 3"><i></i></button>
+        </div>
+        <div class="cake">
+          <div class="icing"></div><div class="drip d1"></div><div class="drip d2"></div><div class="drip d3"></div>
+          <div class="cake-band"></div>
+        </div>
+        <div class="cake-plate"></div>
+      </div>
+      <p class="wish-message" id="wishMessage" aria-live="polite">Close your eyes, make a wish, and tap each candle ✨</p>
+      <button class="gold-button small-button" id="wishButton">Celebrate! <span>✦</span></button>
+      <button class="gold-button small-button" id="cakeCutButton">🔪 Cut the birthday cake</button>
+      <p class="cut-message" id="cutMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="finale section">
+      <div class="finale-stars">✦　✧　✦　✧　✦</div>
+      <p class="section-kicker reveal">ALWAYS AND FOREVER</p>
+      <h2 class="final-title reveal">You are my<br><em>favourite blessing.</em></h2>
+      <p class="final-copy reveal">Happy Birthday, my love, Mahalakshmi.<br>Thank you for making my life more colourful, more meaningful and more beautiful.<br><em>I am so lucky to have you. Today, tomorrow and always — I choose you.</em></p>
+      <div class="final-heart reveal">♥</div>
+      <p class="forever reveal">You are my today, all my tomorrows, and my always.</p>
+      <p class="forever reveal">Made with all my love, just for you.</p>
+      <button class="gold-button finale-button reveal" id="grandFinale">Create our grand finale <span>✦</span></button>
+      <button class="replay-button reveal" id="replay">↻ Replay the magic</button>
+    </section>
+  </main>
+
+  <div class="cinematic-overlay" id="cinematicOverlay" aria-hidden="true">
+    <div class="cinematic-halo"></div>
+    <div class="cinematic-stars" id="cinematicStars"></div>
+    <div class="cinematic-content">
+      <p class="cinematic-kicker" id="cinematicKicker">A SURPRISE MADE WITH LOVE</p>
+      <h2 id="cinematicTitle">For my Mahalakshmi</h2>
+      <p id="cinematicSubtitle">You make my world more beautiful.</p>
+      <div class="cinematic-scene" id="cinematicScene" aria-live="polite" aria-label="Birthday surprise animation">
+        <div class="scene-door"><span>M</span></div>
+        <div class="scene-roses">🌹　🌹　🌹</div>
+        <div class="scene-letter">💌</div>
+        <div class="scene-gift">🎁</div>
+        <div class="scene-fireworks">✦　✧　✦</div>
+      </div>
+      <div class="cinematic-heart">♥</div>
+      <p class="cinematic-step" id="cinematicStep">A little magic is waiting…</p>
+      <button class="gold-button cinematic-close" id="closeCinematic">Continue <span>♥</span></button>
+    </div>
+  </div>
+
+  <div class="photo-lightbox" id="photoLightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <img id="lightboxImage" alt="Our memory">
+    <p>My favourite memories are the ones with you. ♥</p>
+  </div>
+
+  <footer><span>MADE WITH ♥ FOR MAHALAKSHMI</span><span>25 · 12 · 2026</span></footer>
+  <audio id="birthdayAudio" src="music/birthday-song.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
